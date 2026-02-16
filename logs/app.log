@@ -1042,3 +1042,87 @@ IndexError: no such group
 2025-10-15 21:38:20,417:INFO: * Restarting with watchdog (windowsapi)
 2025-10-15 21:38:23,686:WARNING: * Debugger is active!
 2025-10-15 21:38:23,689:INFO: * Debugger PIN: 333-788-793
+2025-11-29 22:20:02,273:INFO:[31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-11-29 22:20:02,274:INFO:[33mPress CTRL+C to quit[0m
+2025-11-29 22:20:02,289:INFO: * Restarting with watchdog (windowsapi)
+2025-11-29 22:20:03,715:WARNING: * Debugger is active!
+2025-11-29 22:20:03,719:INFO: * Debugger PIN: 637-844-857
+2025-11-29 22:20:09,796:INFO:127.0.0.1 - - [29/Nov/2025 22:20:09] "GET / HTTP/1.1" 200 -
+2025-11-29 22:20:09,940:INFO:127.0.0.1 - - [29/Nov/2025 22:20:09] "GET /static/style.css HTTP/1.1" 200 -
+2025-11-29 22:20:10,582:INFO:127.0.0.1 - - [29/Nov/2025 22:20:10] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2025-11-29 22:47:18,405:INFO:[31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-11-29 22:47:18,406:INFO:[33mPress CTRL+C to quit[0m
+2025-11-29 22:47:18,426:INFO: * Restarting with watchdog (windowsapi)
+2025-11-29 22:47:23,555:WARNING: * Debugger is active!
+2025-11-29 22:47:23,574:INFO: * Debugger PIN: 637-844-857
+2025-11-29 22:47:23,710:INFO:127.0.0.1 - - [29/Nov/2025 22:47:23] "GET / HTTP/1.1" 200 -
+2025-11-29 22:47:23,921:INFO:127.0.0.1 - - [29/Nov/2025 22:47:23] "GET /static/style.css HTTP/1.1" 200 -
+2025-11-29 22:47:24,605:INFO:127.0.0.1 - - [29/Nov/2025 22:47:24] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2025-11-29 22:48:24,258:INFO:127.0.0.1 - - [29/Nov/2025 22:48:24] "GET / HTTP/1.1" 200 -
+2025-11-29 22:51:26,062:INFO:package: mysql.connector.plugins
+2025-11-29 22:51:26,062:INFO:plugin_name: caching_sha2_password
+2025-11-29 22:51:26,063:INFO:AUTHENTICATION_PLUGIN_CLASS: MySQLCachingSHA2PasswordAuthPlugin
+2025-11-29 22:51:26,472:INFO: * Detected change in 'C:\\Users\\Priyanshi\\AppData\\Roaming\\Python\\Python313\\site-packages\\sklearn\\utils\\validation.py', reloading
+2025-11-29 22:51:27,459:INFO: * Restarting with watchdog (windowsapi)
+2025-11-29 22:51:43,320:WARNING: * Debugger is active!
+2025-11-29 22:51:43,328:INFO: * Debugger PIN: 637-844-857
+2025-11-29 22:51:58,360:INFO:package: mysql.connector.plugins
+2025-11-29 22:51:58,360:INFO:plugin_name: caching_sha2_password
+2025-11-29 22:51:58,360:INFO:AUTHENTICATION_PLUGIN_CLASS: MySQLCachingSHA2PasswordAuthPlugin
+2025-11-29 22:51:58,478:INFO:Processed policy: LIC12345 | Rule: Approved | AI: Approved
+2025-11-29 22:51:58,508:INFO:127.0.0.1 - - [29/Nov/2025 22:51:58] "POST /upload HTTP/1.1" 200 -
+2025-11-29 22:51:58,770:INFO:127.0.0.1 - - [29/Nov/2025 22:51:58] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-11-29 22:59:48,742:INFO:[31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-11-29 22:59:48,743:INFO:[33mPress CTRL+C to quit[0m
+2025-11-29 22:59:48,767:INFO: * Restarting with watchdog (windowsapi)
+2025-11-29 22:59:58,898:WARNING: * Debugger is active!
+2025-11-29 22:59:58,910:INFO: * Debugger PIN: 637-844-857
+2025-11-29 23:00:02,878:INFO:package: mysql.connector.plugins
+2025-11-29 23:00:02,878:INFO:plugin_name: caching_sha2_password
+2025-11-29 23:00:02,879:INFO:AUTHENTICATION_PLUGIN_CLASS: MySQLCachingSHA2PasswordAuthPlugin
+2025-11-29 23:00:02,981:INFO:Processed policy: LIC12345 | Rule: Approved | AI: Approved
+2025-11-29 23:00:03,002:INFO:127.0.0.1 - - [29/Nov/2025 23:00:03] "POST /upload HTTP/1.1" 200 -
+2025-11-29 23:00:03,690:INFO:127.0.0.1 - - [29/Nov/2025 23:00:03] "GET / HTTP/1.1" 200 -
+2025-11-29 23:00:03,947:INFO:127.0.0.1 - - [29/Nov/2025 23:00:03] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-11-29 23:00:24,512:INFO:Processed policy: LIC54986 | Rule: Policy not found. | AI: Rejected
+2025-11-29 23:00:24,514:INFO:127.0.0.1 - - [29/Nov/2025 23:00:24] "POST /upload HTTP/1.1" 200 -
+2025-11-29 23:00:24,573:INFO:127.0.0.1 - - [29/Nov/2025 23:00:24] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-12-05 10:43:18,071:INFO:[31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-12-05 10:43:18,073:INFO:[33mPress CTRL+C to quit[0m
+2025-12-05 10:43:18,105:INFO: * Restarting with watchdog (windowsapi)
+2025-12-05 10:43:20,194:WARNING: * Debugger is active!
+2025-12-05 10:43:20,208:INFO: * Debugger PIN: 637-844-857
+2025-12-05 10:43:43,317:INFO:127.0.0.1 - - [05/Dec/2025 10:43:43] "GET / HTTP/1.1" 200 -
+2025-12-05 10:43:43,421:INFO:127.0.0.1 - - [05/Dec/2025 10:43:43] "GET /static/style.css HTTP/1.1" 200 -
+2025-12-05 10:44:01,934:INFO:127.0.0.1 - - [05/Dec/2025 10:44:01] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2025-12-05 10:44:21,841:INFO:package: mysql.connector.plugins
+2025-12-05 10:44:21,841:INFO:plugin_name: caching_sha2_password
+2025-12-05 10:44:21,842:INFO:AUTHENTICATION_PLUGIN_CLASS: MySQLCachingSHA2PasswordAuthPlugin
+2025-12-05 10:44:21,947:INFO: * Detected change in 'C:\\Users\\Priyanshi\\AppData\\Roaming\\Python\\Python313\\site-packages\\sklearn\\utils\\validation.py', reloading
+2025-12-05 10:44:21,995:INFO:Processed policy: LIC12345 | Rule: Approved | AI: Approved
+2025-12-05 10:44:21,997:INFO:127.0.0.1 - - [05/Dec/2025 10:44:21] "POST /upload HTTP/1.1" 200 -
+2025-12-05 10:44:22,041:INFO:127.0.0.1 - - [05/Dec/2025 10:44:22] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-12-05 10:44:22,867:INFO: * Restarting with watchdog (windowsapi)
+2025-12-05 10:44:28,316:WARNING: * Debugger is active!
+2025-12-05 10:44:28,323:INFO: * Debugger PIN: 637-844-857
+2025-12-05 10:45:12,698:INFO:127.0.0.1 - - [05/Dec/2025 10:45:12] "GET / HTTP/1.1" 200 -
+2025-12-05 10:45:12,780:INFO:127.0.0.1 - - [05/Dec/2025 10:45:12] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-12-05 10:45:23,478:INFO:package: mysql.connector.plugins
+2025-12-05 10:45:23,478:INFO:plugin_name: caching_sha2_password
+2025-12-05 10:45:23,479:INFO:AUTHENTICATION_PLUGIN_CLASS: MySQLCachingSHA2PasswordAuthPlugin
+2025-12-05 10:45:23,516:INFO:Processed policy: LIC12345 | Rule: Approved | AI: Approved
+2025-12-05 10:45:23,517:INFO:127.0.0.1 - - [05/Dec/2025 10:45:23] "POST /upload HTTP/1.1" 200 -
+2025-12-05 10:45:23,557:INFO:127.0.0.1 - - [05/Dec/2025 10:45:23] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-12-05 11:55:47,147:INFO:[31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-12-05 11:55:47,147:INFO:[33mPress CTRL+C to quit[0m
+2025-12-05 11:55:47,161:INFO: * Restarting with watchdog (windowsapi)
+2025-12-05 11:55:49,239:WARNING: * Debugger is active!
+2025-12-05 11:55:49,242:INFO: * Debugger PIN: 637-844-857
+2025-12-05 11:55:59,180:INFO:127.0.0.1 - - [05/Dec/2025 11:55:59] "GET / HTTP/1.1" 200 -
+2025-12-05 11:55:59,280:INFO:127.0.0.1 - - [05/Dec/2025 11:55:59] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-12-05 11:55:59,339:INFO:127.0.0.1 - - [05/Dec/2025 11:55:59] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
